@@ -21,6 +21,7 @@ Each lab folder is its own Flutter project.
 1. One time only: run `setup_all.bat` (Windows) or `setup_all.sh` (macOS/Linux) from this folder.
 2. Open a lab folder in a terminal and run `flutter run -d chrome`.
 
-## Members (if required)
-
-Replace this section with the actual names for your group.
+## Members 
+Project Manager - Bajita, Prince Wacky
+System Analyst - Sison, John Benedict
+Lead Developer & Quality Assurance - Lopez, John Claude
