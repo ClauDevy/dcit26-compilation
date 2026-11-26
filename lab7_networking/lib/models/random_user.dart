@@ -52,7 +52,7 @@ class RandomUser {
   final String uuid;
 
   String get fullName {
-    final String name = <String>[title, firstName, lastName]
+    final String name = <String>[firstName, lastName]
         .where((String part) => part.isNotEmpty)
         .join(' ');
     return name.isEmpty ? 'Unknown user' : name;

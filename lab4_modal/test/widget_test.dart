@@ -6,7 +6,7 @@ void main() {
       (WidgetTester tester) async {
     await tester.pumpWidget(const MyApp());
 
-    await tester.tap(find.text('Open Modal'));
+    await tester.tap(find.text('OPEN MODAL'));
     await tester.pumpAndSettle();
     expect(find.text('CLOSE'), findsOneWidget);
 
