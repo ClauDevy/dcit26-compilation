@@ -22,6 +22,7 @@ Each lab folder is its own Flutter project.
 2. Open a lab folder in a terminal and run `flutter run -d chrome`.
 
 ## Members 
-Project Manager - Bajita, Prince Wacky
-System Analyst - Sison, John Benedict
-Lead Developer & Quality Assurance - Lopez, John Claude
+
+Project Manager - Bajita, Prince Wacky.
+System Analyst - Sison, John Benedict.
+Lead Developer & Quality Assurance - Lopez, John Claude.
