@@ -23,6 +23,6 @@ Each lab folder is its own Flutter project.
 
 ## Members 
 
-Project Manager - Bajita, Prince Wacky.
-System Analyst - Sison, John Benedict.
-Lead Developer & Quality Assurance - Lopez, John Claude.
+- Project Manager - Bajita, Prince Wacky
+- System Analyst - Sison, John Benedict
+- Lead Developer & Quality Assurance - Lopez, John Claude
